@@ -1,0 +1,10 @@
+{
+  "name": "asd-ste100-ko",
+  "description": "ASD-STE100 원칙을 한국어 답에 옮긴 스킬 (엄격 / 80% / bridge). danyuchn/asd-ste100-skill (MIT)의 한국어 파생판",
+  "author": {
+    "name": "Zeka-0337"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Zeka-0337/asd-ste100-ko-skill",
+  "homepage": "https://github.com/Zeka-0337/asd-ste100-ko-skill"
+}

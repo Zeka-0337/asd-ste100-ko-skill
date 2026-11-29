@@ -1,0 +1,11 @@
+{
+  "name": "asd-ste100-ko",
+  "description": "The asd-ste100-ko skill as a Claude Code plugin",
+  "owner": { "name": "Zeka-0337" },
+  "plugins": [
+    {
+      "name": "asd-ste100-ko",
+      "source": "./"
+    }
+  ]
+}
